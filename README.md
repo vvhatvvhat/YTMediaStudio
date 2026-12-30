@@ -2,6 +2,8 @@
 
 YTMediaStudio is a Windows desktop interface for yt-dlp. Paste a media URL to read its metadata, choose an available audio or video format, and follow the download in the app.
 
+![YTMediaStudio showing a media preview and an active download](docs/download.png)
+
 ## Features
 
 - Metadata preview and available quality options.
